@@ -2,7 +2,7 @@
 A Claude skill that turns serious, data-heavy ideas into one witty, story-led illustration. Painterly ink, sunlit walls, one idea per picture.
 
 
-![A gardener on a ladder clips a tall hedge into a sleepy bear beside a shorter, plain hedge](sample-illustrations/27-12-2026-topiary-story-graph.png)
+**Follow me on Instagram: [@sidbasically](https://www.instagram.com/sidbasically/)**
 
 ## What it does
 
@@ -67,14 +67,7 @@ You get the artwork without text, plus a headline, labels and a source line to a
 
 ## Samples
 
-Both samples tell the same story: AI companies spent more on US advertising in the first eight months of 2026 than in 2023 to 2025 combined. The heights are illustrative.
-
-| Story graph | Simple graph |
-|---|---|
-| ![Gardener shaping a tall hedge into a bear](sample-illustrations/27-12-2026-topiary-story-graph.png) | ![Two coin stacks with a plush toy on the taller one](sample-illustrations/27-12-2026-coin-stacks-graph.png) |
-| Trust is being groomed on purpose | The money is buying cuteness |
-
-Figures are from MediaRadar, as reported in the press.
+See finished examples in the [`sample-illustrations`](sample-illustrations) folder.
 
 ## What's inside
 
@@ -86,4 +79,4 @@ sample-illustrations/         Finished examples
 
 ## Licence
 
-See [LICENSE](LICENSE). Made by [@sidbasically](https://www.instagram.com/sidbasically/).
+See [LICENSE](LICENSE).
